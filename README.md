@@ -11,3 +11,5 @@
 - Grouped all resources into single resource group
 - Set the Blob container access level to private
 - Restricted Virtual Machine inbound ports
+
+(read page wiki for more)
